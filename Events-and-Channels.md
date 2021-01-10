@@ -12,7 +12,5 @@ Contains events related to the single game:
 
 - GameFinished(game)
 - GameUpdated(game)
-- UserJoinedSquad(squad, user)
-- UserChangedSquad(squads)
-- UserLeftSquad(squad, user)
+- SquadMembersChanged(squad)
 
