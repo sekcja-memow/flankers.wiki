@@ -17,3 +17,5 @@ Games are ended after an hour of their start_date. Sending start_voting event wi
 - Users can then join game squads. They can be denied if they have insufficient funds, or the game has team type, and squad was already locked for a team (user from another team joined this squad).
 - After the game start_date, it has officialy begun. Owner can end it early with end_game, it can be finished after voting timer (after start_voting) command, or it can finish naturally after an hour from start_date. Before game completion, users can report game votes.
 - When the game ends, ranking points are assigned, player balances are updated according to the bets (bets of losing players are divided equally among the winners), and the game is marked complete. Database is also updated with match history for each of participants.
+
+Each time when user joins a squad, game is finished or another update occurs, event will be emitted and published through websockets. See events page to what is emitted.
