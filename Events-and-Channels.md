@@ -10,7 +10,10 @@ This sections lists channel names and the events they broadcast. Names in the pa
 
 Contains events related to the single game:
 
-- GameFinished(game)
-- GameUpdated(game)
-- SquadMembersChanged(squad)
+- GameFinished(game) - game is updated game instance
+- GameUpdated(game) - game is updated game instance
+- SquadMembersChanged(squad) - squad is fresh Squad model instance with new members list
+- GameVotingStarted(game, timer) - timer is ammount of time for which voting is active
 
+## user.{id}
+- WalletCharged(wallet, ammount) - wallet is a fresh model which contains new balance, ammount is self-explanatory
