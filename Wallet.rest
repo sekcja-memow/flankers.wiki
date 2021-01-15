@@ -1,5 +1,5 @@
 # Wallet charges
-After the wallet is charged each time, the charge record has `source` field associated with it. There are four types for now:
+After the wallet is charged each time, the charge record has *source* field associated with it. There are four types for now:
 
 ```php
 namespace App\Constants;
