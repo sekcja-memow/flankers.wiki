@@ -1,0 +1,14 @@
+# Wallet charges
+After the wallet is charged each time, it has charge source associated with it. There are four types for now:
+
+```php
+namespace App\Constants;
+
+class WalletChargeSource
+{
+    public const GENERIC = 'generic'; // default value, it can be set up only manually, and is reserved for admin tasks
+    public const GAME_WON = 'game_won';
+    public const GAME_LOST = 'game_lost'; 
+    public const PURCHASE = 'purchase'; // Created after user charges wallet with real money
+}
+```
